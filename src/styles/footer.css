@@ -1,0 +1,94 @@
+footer {
+	margin-top: auto;
+	position: sticky;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	z-index: var(--z-raised);
+
+}
+
+.disclaimer {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: var(--space-md);
+
+	background-color: var(--color-surface);
+	border-top: 2px solid var(--color-surface-2);
+	box-shadow: var(--shadow-lg);
+
+	padding: var(--space-md) var(--space-xl);
+}
+
+.modal-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: var(--z-modal);
+
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+
+	background-color: rgba(74, 55, 40, 0.35);
+	backdrop-filter: blur(4px);
+	padding: var(--space-md);
+}
+
+.modal-card {
+	width: 100%;
+	max-width: 520px;
+	background-color: var(--color-surface);
+	border-radius: var(--radius-xl) var(--radius-xl) var(--radius-lg) var(--radius-lg);
+	box-shadow: var(--shadow-lg);
+	padding: var(--space-xl);
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-lg);
+	margin-bottom: var(--space-md);
+}
+
+.modal-card__title {
+	font-size: var(--text-lg);
+	font-weight: var(--weight-extrabold);
+	color: var(--color-text);
+}
+
+.modal-card__body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-md);
+	font-size: var(--text-sm);
+	font-weight: var(--weight-medium);
+	color: var(--color-text);
+	line-height: var(--leading-loose);
+}
+
+.modal-card__note {
+	background-color: var(--color-butter-soft);
+	border-radius: var(--radius-md);
+	padding: var(--space-md);
+	color: var(--color-text-soft);
+	font-weight: var(--weight-bold);
+}
+
+.modal-card__close {
+	align-self: center;
+	background-color: var(--color-peach);
+	color: var(--color-text-inv);
+	font-size: var(--text-sm);
+	font-weight: var(--weight-bold);
+	border-radius: var(--radius-full);
+	padding: var(--space-sm) var(--space-xl);
+	box-shadow: var(--shadow-sm);
+	transition:
+		background-color var(--transition-base),
+		transform var(--transition-fast),
+		box-shadow var(--transition-base);
+}
+
+.modal-card__close:hover {
+	background-color: var(--color-focus);
+	transform: translateY(-2px);
+	box-shadow: var(--shadow-md);
+}

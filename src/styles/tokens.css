@@ -1,0 +1,101 @@
+/* ============================================
+   nt-pits-app — Design Tokens
+   Soft Harvest palette · Nunito · Cozy system
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800&display=swap');
+
+:root {
+
+	/* ── Typography ─────────────────────────── */
+	--font-base: 'Nunito', sans-serif;
+
+	--text-xs: 13px;
+	--text-sm: 15px;
+	--text-md: 18px;
+	--text-lg: 22px;
+	--text-xl: 28px;
+
+	--weight-regular: 400;
+	--weight-medium: 500;
+	--weight-bold: 700;
+	--weight-extrabold: 800;
+
+	--leading-tight: 1.3;
+	--leading-base: 1.6;
+	--leading-loose: 1.9;
+
+	/* ── Colors — Backgrounds ───────────────── */
+	--color-bg: #FDF6ED;
+	/* warm cream — app background */
+	--color-surface: #FFF8F0;
+	/* off-white — bubbles, cards */
+	--color-surface-2: #F5ECD7;
+	/* warm sand — inputs, dividers */
+
+	/* ── Colors — Accents ───────────────────── */
+	--color-peach: #F5A98A;
+	/* soft coral — companion bubble, CTAs */
+	--color-peach-soft: #FAD4C0;
+	/* lighter peach — hover bg, tints */
+	--color-butter: #F7D67A;
+	/* butter yellow — selected, highlights */
+	--color-butter-soft: #FDF0B8;
+	/* lighter butter — focus bg */
+	--color-sage: #B5C9A8;
+	/* muted sage — calm secondary accent */
+	--color-sage-soft: #DCE9D5;
+	/* lighter sage — success tint */
+
+	/* ── Colors — Text ──────────────────────── */
+	--color-text: #4A3728;
+	/* warm dark brown — primary text */
+	--color-text-soft: #9C7E6A;
+	/* warm taupe — hints, secondary */
+	--color-text-inv: #FDF6ED;
+	/* cream — text on dark surfaces */
+
+	/* ── Colors — States ────────────────────── */
+	--color-focus: #E8875C;
+	/* deeper peach — focus rings, hover */
+	--color-success: #8DBF8A;
+	/* soft green — confirmation */
+	--color-error: #E07070;
+	/* muted red — gentle error state */
+
+	/* ── Border Radius ──────────────────────── */
+	--radius-sm: 12px;
+	/* tags, badges */
+	--radius-md: 20px;
+	/* buttons, inputs */
+	--radius-lg: 28px;
+	/* chat bubbles */
+	--radius-xl: 36px;
+	/* cards, panels */
+	--radius-full: 9999px;
+	/* pill buttons */
+
+	/* ── Shadows ────────────────────────────── */
+	--shadow-sm: 0 2px 8px rgba(74, 55, 40, 0.08);
+	--shadow-md: 0 4px 16px rgba(74, 55, 40, 0.10);
+	--shadow-lg: 0 8px 28px rgba(74, 55, 40, 0.12);
+
+	/* ── Spacing ────────────────────────────── */
+	--space-xs: 4px;
+	--space-sm: 8px;
+	--space-md: 16px;
+	--space-lg: 24px;
+	--space-xl: 40px;
+	--space-2xl: 64px;
+
+	/* ── Transitions ────────────────────────── */
+	--transition-fast: 150ms ease-out;
+	--transition-base: 250ms ease-out;
+	--transition-slow: 400ms ease-out;
+
+	/* ── Z-index scale ──────────────────────── */
+	--z-base: 0;
+	--z-raised: 10;
+	--z-overlay: 100;
+	--z-modal: 200;
+}
